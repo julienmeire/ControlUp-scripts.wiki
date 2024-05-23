@@ -265,7 +265,7 @@ If (Get-Module -ListAvailable -Name VMware.PowerCLI) {
 
 ```
 
-Annexe 24
+# Annexe 24
 ```
 
 param(
@@ -299,7 +299,7 @@ try {
 
 ```
 
-Annexe 25
+# Annexe 25
 ```
 
 param(
@@ -369,7 +369,7 @@ Disconnect-VIServer -Server $server -Confirm:$false
 
 ```
 
-Annexe 26
+# Annexe 26
 ```
 
 param(
@@ -403,7 +403,7 @@ Write-Host "Le Pid $Pid est limité maintenant limité à $maxWorkingSetMB MB de
 
 ```
 
-Annexe 27
+# Annexe 27
 ```
 
 param(
@@ -469,13 +469,13 @@ Disconnect-VIServer -Server $vCenter -Confirm:$false
 
 ```
 
-Annexe 28
+# Annexe 28
 ![migr2](https://github.com/julienmeire/ControlUp-scripts/assets/71373002/c9fbee75-fd64-4a85-b8ee-f57b163288b1)
 
- Annexe 29
+ # Annexe 29
 ![migr4](https://github.com/julienmeire/ControlUp-scripts/assets/71373002/d8d49467-bb13-4a1a-9948-2e552bc48d28)
 
-Annexe 30
+# Annexe 30
 ```
 
 $vCenter = "fqdn"
@@ -615,15 +615,15 @@ foreach ($hostName in $highLoadHosts) {
 
 ```
 
-Annexe 31
+# Annexe 31
 ![commande](https://github.com/julienmeire/ControlUp-scripts/assets/71373002/0e1bcaed-da2b-4f34-87ad-ef13b622d78c)
 
-Annexe 32
+# Annexe 32
 ![demo2](https://github.com/julienmeire/ControlUp-scripts/assets/71373002/63663255-358d-4dcb-8fd6-aa4b37ac2abf)
 
-Annexe 33
+# Annexe 33
 ![demo3](https://github.com/julienmeire/ControlUp-scripts/assets/71373002/957a0604-e323-4272-b709-b1e7ffbb010b)
 
-Annexe 34
+# Annexe 34
 ![enrich](https://github.com/julienmeire/ControlUp-scripts/assets/71373002/df46aaab-eeb7-4945-b05c-b76ad681c158)
 
