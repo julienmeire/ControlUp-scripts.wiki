@@ -410,6 +410,7 @@ Write-Host "Le Pid $Pid est limité maintenant limité à $maxWorkingSetMB MB de
 }
 
 ```
+https://github.com/julienmeire/ControlUp-scripts/tree/master/limitation-memoire-processus
 
 # Annexe 27
 ```
