@@ -88,6 +88,8 @@ try {
 }
 
 ```
+https://github.com/julienmeire/ControlUp-scripts/tree/master/check-utilisation-CPU-et-memoire-physique
+
 
 # Annexe 19
 ```
@@ -126,9 +128,9 @@ Write-Host "SID de l'ordinateur: $computerSID"
 Write-Host "SID de l'objet de domaine utilise par l'Active Directory: $domainSID"
 
 ```
+https://github.com/julienmeire/ControlUp-scripts/tree/master/obtient-SID-machine-et-domaine
 
 #  Annexe 20
-script sante
 
 ```
 
@@ -197,6 +199,8 @@ Check-NetworkStatus
 Check-SystemPerformance
 
 ```
+https://github.com/julienmeire/ControlUp-scripts/tree/master/check-sante-machine
+
 # Annexe 21
 ![sante2](https://github.com/julienmeire/ControlUp-scripts/assets/71373002/f91f0c91-1b80-413c-a662-0b29dd9171cf)
 
@@ -227,6 +231,7 @@ $SortedProfiles | ForEach-Object {
 
 Write-Output "Tâche exécutée"
 ```
+https://github.com/julienmeire/ControlUp-scripts/blob/master/calcul-taille-profil/calcul-taille-profil.ps1
 
 # Annexe 23
 ```
@@ -264,6 +269,7 @@ If (Get-Module -ListAvailable -Name VMware.PowerCLI) {
 }
 
 ```
+https://github.com/julienmeire/ControlUp-scripts/tree/master/installe-PowerCLI
 
 # Annexe 24
 ```
@@ -298,6 +304,7 @@ try {
 }
 
 ```
+https://github.com/julienmeire/ControlUp-scripts/tree/master/test-%C3%A9v%C3%A8nement
 
 # Annexe 25
 ```
@@ -368,6 +375,7 @@ foreach ($vm in $vms) {
 Disconnect-VIServer -Server $server -Confirm:$false
 
 ```
+https://github.com/julienmeire/ControlUp-scripts/tree/master/mise-hors-tension-vm
 
 # Annexe 26
 ```
@@ -468,6 +476,7 @@ if ($vm -and $destinationHost) {
 Disconnect-VIServer -Server $vCenter -Confirm:$false
 
 ```
+https://github.com/julienmeire/ControlUp-scripts/blob/master/migre-vm-autre-esxi/migre-vm-autre-esxi.ps1
 
 # Annexe 28
 ![migr2](https://github.com/julienmeire/ControlUp-scripts/assets/71373002/c9fbee75-fd64-4a85-b8ee-f57b163288b1)
@@ -614,6 +623,7 @@ foreach ($hostName in $highLoadHosts) {
     }
 
 ```
+https://github.com/julienmeire/ControlUp-scripts/tree/master/equilibrage-nombre-vdi
 
 # Annexe 31
 ![commande](https://github.com/julienmeire/ControlUp-scripts/assets/71373002/0e1bcaed-da2b-4f34-87ad-ef13b622d78c)
